@@ -23,6 +23,26 @@ El objetivo principal es mejorar:
 
 ---
 
+## 🖼️ Evidencia del Proyecto
+
+### 🔹 Ejecución en SQLite Online
+
+La siguiente imagen muestra la ejecución de los archivos `.sql` en la plataforma web:
+
+![Ejecución SQL](./sqlite.jpg)
+
+📎 Plataforma utilizada: https://sqliteonline.com/
+
+---
+
+### 🔹 Modelo Relacional
+
+A continuación se presenta el modelo relacional del sistema:
+
+![Modelo Relacional](./abp-7-modelo.png)
+
+---
+
 ## 📚 Índice
 
 - [1. Lecciones y Objetivos](#1-lecciones-y-objetivos)
@@ -141,4 +161,4 @@ Cada transacción es completamente rastreable, facilitando auditorías y control
 
 ## 📄 Licencia
 
-Este proyecto es de carácter académico.
+Este proyecto es de carácter académico.rácter académico.
